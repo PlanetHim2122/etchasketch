@@ -1,0 +1,18 @@
+.container {
+    width: 960px;
+    height: 560;
+    background-color: white;
+    border: 1px solid red;
+    display: flex;
+    flex-wrap: wrap;
+}
+.resetbutton{
+    margin-bottom: 16px;
+    padding: 10px;
+    border-radius: 10px;
+    color: aquamarine;
+    background-color: hotpink;
+    font-size: 25px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
